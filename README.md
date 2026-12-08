@@ -1,6 +1,6 @@
 # Zachary Adams
 
-[zacharyadams03@gmail.com](mailto:zacharyadams03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/zachary-adams-583858233) · [GitHub](https://github.com/zadams03) · [Download CV (PDF)](https://github.com/zadams03/cv/blob/main/Zachary_Adams_CV.pdf?raw=true)
+[zacharyadams03@gmail.com](mailto:zacharyadams03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/zachary-adams-583858233) · [GitHub](https://github.com/zadams03) · [Download CV (PDF)](https://github.com/zadams03/Resume/blob/main/Zachary%20Adams%20CV.pdf?raw=true) 
 
 ---
 
